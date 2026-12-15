@@ -112,6 +112,7 @@
     '<h2 class="foot-h pay-h">Medios de pago</h2><ul class="pay" aria-label="Tarjetas de débito y crédito aceptadas"><li>VISA</li><li>Mastercard</li><li>Amex</li></ul><p class="pay-note">Débito y crédito, bancarizadas.</p></div>' +
     '</div>' +
     '<div class="foot-legal"><p>Contenido y precios de ejemplo, relevados de eatbox.com.ar el 15/12/2026. © Eat Box 2026, todos los derechos reservados sobre su marca y sus productos.</p>' +
+    '<p class="foot-version">Diseño v2 · 15/12/2026 · Propuesta de Data Analysis</p>' +
     '<p>Plataforma de la tienda actual: Tiendanube. Esta propuesta es un sitio estático de demostración y no procesa pagos.</p>' +
     '<p class="foot-tools"><button type="button" class="link-btn" data-lite-toggle aria-pressed="false">Modo liviano</button><span aria-hidden="true"> · </span><button type="button" class="link-btn" data-panel>Ver eventos medidos (demo)</button></p></div>' +
     '</div></footer>';

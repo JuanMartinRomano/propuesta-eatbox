@@ -869,3 +869,4 @@ main .summary h2[style], main .summary h2 { font-size: 2.2rem !important; }
 .pdp-actions { gap: var(--s3) var(--s4); }
 .pdp-actions .label { display: block; margin-bottom: 8px; }
 .section + .section { padding-top: clamp(40px, 6vw, 96px); }
+.foot-version { letter-spacing: .08em; text-transform: uppercase; font-size: .72rem; color: var(--terra-hi); }
