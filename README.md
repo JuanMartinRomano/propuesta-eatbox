@@ -40,6 +40,7 @@ y abrir `http://localhost:8000`. También funciona servido desde cualquier hosti
 
 ## Animación, accesibilidad y rendimiento
 
+- Capa de movimiento: titulares que suben palabra por palabra, aparición escalonada de bloques, parallax suave en imágenes grandes, cinta editorial que se acelera con el scroll, encabezado que se compacta, barra de progreso de lectura y botones con barrido de color.
 - Escena 3D en el hero con three.js (caja que se abre con bocados orbitando). Se carga solo cuando hay lugar y capacidad.
 - `prefers-reduced-motion`: se desactivan escena 3D, cinta en movimiento, inclinación, efectos de aparición y autoplay del carrusel.
 - **Modo liviano**: se activa solo con ahorro de datos, conexión 2g/3g, poca memoria o pocos núcleos, o a mano con el botón "Modo liviano" del pie (también con `?lite=1`). Quita el 3D y los efectos, y deja el sitio en HTML, CSS y SVG.
@@ -51,7 +52,7 @@ y abrir `http://localhost:8000`. También funciona servido desde cualquier hosti
 | Librería | Uso | Licencia |
 | --- | --- | --- |
 | three.js 0.187 (solo las clases usadas, minificado) en `assets/vendor/three-lite.min.js` | escena 3D del hero | MIT, ver `assets/vendor/three.LICENSE.txt` |
-| Fraunces y Figtree (variables, latin) en `assets/fonts/` | tipografía de títulos y de texto | SIL OFL 1.1, licencias junto a las fuentes |
+| Cormorant Garamond e Instrument Sans (variables, latin) en `assets/fonts/` | tipografía de títulos y de texto | SIL OFL 1.1, licencias junto a las fuentes |
 
 `three-lite.min.js` se generó una sola vez con esbuild a partir del paquete npm `three`; el sitio en sí no requiere ningún build.
 
