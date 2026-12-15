@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Envíos y horarios de entrega | Eat Box, propuesta de rediseño</title>
+<meta name="description" content="Envíos refrigerados de martes a sábado, horarios de entrega y Pick Up Point de Eat Box.">
+<meta name="theme-color" content="#241714">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body data-page="envios">
+<div id="app-header"></div>
+<main id="main">
+<section class="page-head"><div class="wrap">
+<p class="crumbs"><a href="index.html">Inicio</a> / <span>Envíos y horarios de entrega</span></p>
+<h1>Envíos y <em>horarios</em> de entrega</h1>
+<p class="lead">Entregamos de martes a sábado, en camión refrigerado, o podés retirar sin costo.</p>
+</div></section>
+<div class="wrap" style="padding-bottom:var(--s6)">
+<nav class="toc" aria-label="En esta página"><a class="chip" href="#envios">Envíos</a><a class="chip" href="#horarios">Horarios de entrega</a><a class="chip" href="#pickup">Pick Up Point</a><a class="chip" href="#calculadora">Calculá tu envío</a></nav>
+<div class="split" style="margin-top:var(--s4)">
+<section id="envios" class="prose" aria-labelledby="h-env"><h2 id="h-env" style="margin-top:0">Envíos</h2>
+<ul>
+<li>Llegan al día siguiente los pedidos hechos antes de las 17:00, según el calendario de entregas.</li>
+<li>Los pedidos hechos después de las 17:00 se cuentan desde el día siguiente.</li>
+<li>Entregamos en CABA, Zona Norte, Zona Oeste y Zona Sur, en camión refrigerado.</li>
+<li>El costo se calcula con tu código postal en el carrito. Los valores de esta propuesta son de ejemplo.</li>
+<li>Los productos de Mini Box no se entregan el 23 ni el 30 de diciembre.</li>
+</ul></section>
+<section id="horarios" class="prose" aria-labelledby="h-hor"><h2 id="h-hor" style="margin-top:0">Horarios de entrega</h2>
+<ul>
+<li>La franja estándar es de 12:00 a 22:00. No podemos asegurar un horario específico.</li>
+<li>El día de la entrega recibís por email un rango más acotado.</li>
+<li>Te avisamos por WhatsApp 15 minutos antes de llegar.</li>
+<li>Si no hay nadie para recibir, esperamos un máximo de 10 cuadras o 15 minutos; después el pedido se reprograma para retirar al día siguiente en el Pick Up Point, de 9 a 18 hs.</li>
+<li>Con el Envío Express elegís una franja de 2 horas, con un costo adicional y sujeta a disponibilidad. No implica entrega en el día. También podés consultarlo por WhatsApp.</li>
+<li>Puede recibir el pedido otra persona: la indicás en el paso de entrega.</li>
+</ul></section>
+</div>
+<section id="pickup" class="panel ol" style="margin-top:var(--s5)" aria-labelledby="h-pick"><h2 id="h-pick" style="margin-top:0;font-size:1.8rem">Pick Up Point</h2>
+<p>Av. Belgrano 2453, Don Torcuato. De martes a sábado, de 13:00 a 17:00. Sin costo de envío.</p></section>
+
+<section id="calculadora" style="margin-top:var(--s6)" aria-labelledby="h-calc"><h2 id="h-calc" style="font-size:clamp(1.6rem,3vw,2.2rem)">Calculá tu envío</h2>
+<div class="calc"><form class="form" id="cp-f" novalidate onsubmit="return false"><div class="field"><label for="cp-i">Código postal</label><input id="cp-i" type="text" inputmode="numeric" maxlength="8" placeholder="Ej: 1428" autocomplete="postal-code"><p class="hint">Por ejemplo 1428 (CABA) o 1648 (Zona Norte).</p></div>
+<div class="field"><label for="cp-h">Hora en que pensás pedir</label><select id="cp-h"><option value="ahora">Ahora</option><option value="antes">Antes de las 17:00</option><option value="despues">Después de las 17:00</option></select></div></form>
+<div role="status" aria-live="polite"><p class="label">Resultado</p><output id="cp-out">Ingresá tu código postal</output><p class="hint" id="cp-det"></p></div></div>
+<div class="table-wrap" style="margin-top:var(--s4)"><table class="table"><caption class="sr-only">Costos de envío de ejemplo por zona</caption><thead><tr><th scope="col">Zona</th><th scope="col">Costo de ejemplo</th></tr></thead><tbody id="zonas-body"></tbody></table></div>
+<p class="hint">Los costos y el calendario de fechas son de ejemplo: el sitio real los calcula en el carrito y esa parte no se pudo leer.</p>
+</section>
+</div>
+</main>
+<div id="app-footer"></div>
+<noscript><p style="padding:16px;background:#fff;color:#000">Esta propuesta necesita JavaScript para mostrar el menú y algunas secciones.</p></noscript>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/tracking.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/info.js"></script>
+</body>
+</html>

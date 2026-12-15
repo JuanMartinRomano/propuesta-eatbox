@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Preguntas frecuentes | Eat Box, propuesta de rediseño</title>
+<meta name="description" content="Preguntas frecuentes de Eat Box: cantidades, cómo comprar, pagos, Factura A y más.">
+<meta name="theme-color" content="#241714">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body data-page="faq">
+<div id="app-header"></div>
+<main id="main">
+<section class="page-head"><div class="wrap">
+<p class="crumbs"><a href="index.html">Inicio</a> / <span>Preguntas frecuentes</span></p>
+<h1>Preguntas <em>frecuentes</em></h1>
+<p class="lead">Todo lo que se pregunta antes de pedir, en un solo lugar.</p>
+</div></section>
+<div class="wrap" style="padding-bottom:var(--s6)">
+<nav class="toc" aria-label="En esta página"><a class="chip" href="#somos">Somos Eat Box</a><a class="chip" href="#cantidades">Cómo calcular cantidades</a><a class="chip" href="#como-comprar">Cómo comprar</a><a class="chip" href="#otras">Otras preguntas</a><a class="chip" href="envios.html">Envíos y horarios</a><a class="chip" href="cambios.html">Cambios y devoluciones</a><a class="chip" href="regenerar.html">Cómo regenerar tu box</a></nav>
+
+<section id="somos" class="prose" style="margin-top:var(--s5)" aria-labelledby="h-somos">
+<h2 id="h-somos">Somos Eat Box</h2>
+<p>Eat Box prepara banquetes en caja, listos para servir, para compartir en casa o en una oficina. Nace de Eat Catering y trabaja con producción propia, entregas refrigeradas de martes a sábado y un Pick Up Point en Don Torcuato.</p>
+<p>Los procesos de elaboración están auditados por un bromatólogo y un licenciado en seguridad e higiene.</p>
+<p>Hay boxes completas, un mercadito para armar a medida, Mini Box de una porción, finger food, línea dulce y opciones sin TACC y vegetarianas.</p>
+</section>
+
+<section id="cantidades" style="margin-top:var(--s6)" aria-labelledby="h-cant">
+<h2 id="h-cant" style="font-size:clamp(1.6rem,3vw,2.2rem)">¿Cómo calcular cantidades?</h2>
+<p class="lead">Indicá cuántas personas son y cómo va a ser la ocasión. La calculadora estima unidades; es una guía de ejemplo y no reemplaza el criterio del equipo de Eat Box.</p>
+<form class="calc" id="calc-f" novalidate onsubmit="return false">
+<div class="form">
+<div class="field"><label for="c-n">Cantidad de personas</label><input id="c-n" type="number" min="1" max="200" value="10" inputmode="numeric"></div>
+<div class="field"><label for="c-t">Tipo de ocasión</label><select id="c-t"><option value="coctel">Cóctel o picada, sin plato principal</option><option value="previa">Entrada antes de un plato principal</option><option value="completa">Comida completa para compartir</option></select></div>
+<p class="hint">Estimación de ejemplo: cóctel 10 bocados por persona, entrada 5 y comida completa 6 bocados más una box.</p>
+</div>
+<div role="status" aria-live="polite"><p class="label">Para <span id="c-p">10</span> personas conviene pedir</p><output id="c-out" for="c-n c-t">100 bocados</output><p id="c-det" class="hint"></p></div>
+</form>
+<h3 style="margin-top:var(--s5)">Combo sugerido para 10 comensales</h3>
+<div class="panel sand">
+<ul class="combo" id="combo-list"></ul>
+<p><strong id="combo-total"></strong></p>
+<button type="button" class="btn" id="combo-add">Agregar el combo al carrito</button>
+<p class="hint" id="combo-msg" role="status"></p>
+</div>
+</section>
+
+<section id="como-comprar" style="margin-top:var(--s6)" aria-labelledby="h-como">
+<h2 id="h-como" style="font-size:clamp(1.6rem,3vw,2.2rem)">Cómo comprar</h2>
+<ol class="prose" style="padding-left:22px"><li><b>Elegí tus productos.</b> Navegá por categoría o usá el buscador. Podés filtrar por sin TACC o vegetariana.</li><li><b>Agregá al carrito.</b> Desde la tarjeta o desde la ficha. El botón confirma con &ldquo;¡Listo!&rdquo; y el contador del carrito se actualiza.</li><li><b>Revisá el carrito.</b> Cambiá cantidades, quitá productos y aplicá un cupón si tenés.</li><li><b>Iniciá la compra.</b> Con el botón &ldquo;Iniciar compra&rdquo; pasás a los datos de entrega.</li><li><b>Completá tus datos.</b> Nombre, email y teléfono. Si necesitás Factura A, marcás la opción.</li><li><b>Elegí cómo recibirlo.</b> Envío a domicilio con tu código postal o retiro sin costo en el Pick Up Point.</li><li><b>Elegí la fecha.</b> El calendario muestra solo las fechas disponibles según tus productos.</li><li><b>Elegí la franja horaria.</b> Estándar de 12:00 a 22:00 o Envío Express en una franja de 2 horas.</li><li><b>Elegí el medio de pago.</b> Tarjeta de débito o crédito, Mercado Pago o transferencia.</li><li><b>Confirmá y revisá tu email.</b> Recibís el número de pedido. Si no aparece, revisá spam o Promociones.</li></ol>
+<p><a class="btn" href="catalogo.html">Ir al catálogo</a></p>
+</section>
+
+<section id="otras" style="margin-top:var(--s6)" aria-labelledby="h-otras">
+<h2 id="h-otras" style="font-size:clamp(1.6rem,3vw,2.2rem)">Otras preguntas</h2>
+<details class="faq"><summary>¿Hay un monto mínimo de compra?</summary><div class="ans"><p>Sí. En el sitio actual el mínimo es de $200.000 sin contar el envío. En esta propuesta el carrito te muestra cuánto falta, sin bloquear la compra de prueba.</p></div></details><details class="faq"><summary>¿Se puede pagar en cuotas?</summary><div class="ans"><p>Con tarjeta de crédito hay 2 cuotas sin interés desde $600.000 y 3 cuotas sin interés desde $1.000.000. Las cuotas se eligen en el último paso, antes de confirmar.</p></div></details><details class="faq"><summary>¿Qué medios de pago aceptan?</summary><div class="ans"><p>Tarjetas de débito y crédito VISA, Mastercard y Amex, Mercado Pago y transferencia bancaria. Si elegís transferencia, tenés hasta 24 horas para enviarla; si no llega, el pedido se cancela.</p></div></details><details class="faq"><summary>¿Emiten Factura A?</summary><div class="ans"><p>Sí. En el paso de entrega marcás &ldquo;Necesito Factura A&rdquo; y cargás razón social y CUIT.</p></div></details><details class="faq"><summary>¿Incluyen vajilla, cubiertos o mozos?</summary><div class="ans"><p>No. Eat Box entrega la comida lista para servir, sin vajilla y sin personal. Para eventos con servicio completo existe <a href="https://www.eatcatering.com.ar/" target="_blank" rel="noopener">Eat Catering<span class="sr-only"> (abre otro sitio)</span></a>.</p></div></details><details class="faq"><summary>¿Puedo congelar los productos?</summary><div class="ans"><p>No se recomienda. La comida puede perder calidad y los pescados y mariscos no deben congelarse. Lo ideal es mantener todo refrigerado y consumirlo dentro de las 48 horas de recibido.</p></div></details><details class="faq"><summary>¿Qué días entregan?</summary><div class="ans"><p>De martes a sábado. Los pedidos hechos antes de las 17:00 llegan al día siguiente, según calendario. Los detalles están en <a href="envios.html">Envíos</a> y <a href="envios.html#horarios">Horarios de entrega</a>.</p></div></details><details class="faq"><summary>¿Hay opciones para celíacos y vegetarianos?</summary><div class="ans"><p>Sí. En el catálogo podés filtrar por &ldquo;Sin TACC&rdquo; y &ldquo;Vegetariana&rdquo;, y combinar ambos filtros. Ante una alergia o intolerancia severa, escribinos por WhatsApp antes de comprar.</p></div></details><details class="faq"><summary>¿Cómo caliento los productos?</summary><div class="ans"><p>Cada box trae una carta con un código para escanear. También está toda la información en <a href="regenerar.html">Cómo regenerar tu box</a>.</p></div></details><details class="faq"><summary>¿Puedo cambiar o cancelar un pedido?</summary><div class="ans"><p>Sí, hasta las 17:00 del día anterior a la entrega. Mirá <a href="cambios.html">Cambios y devoluciones</a>, donde también está el botón de arrepentimiento.</p></div></details><details class="faq"><summary>¿Puede recibir otra persona?</summary><div class="ans"><p>Sí. En el paso de entrega marcás que otra persona recibe o retira el pedido y escribís su nombre.</p></div></details><details class="faq"><summary>¿Quién controla los procesos de elaboración?</summary><div class="ans"><p>Según informa el sitio actual, los procesos están auditados por un bromatólogo y un licenciado en seguridad e higiene.</p></div></details><details class="faq"><summary>¿Cómo los contacto?</summary><div class="ans"><p>Por WhatsApp al +54 9 11 2469-6568, por teléfono al 11 2469-6568 o por email a hola@eatbox.com.ar.</p></div></details>
+<p style="margin-top:var(--s4)">¿No encontraste lo que buscabas? <a data-origen="faq" href="https://wa.me/5491124696568?text=Hola%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">Hacé tu consulta por WhatsApp<span class="sr-only"> (abre otra pestaña)</span></a>.</p>
+</section>
+</div>
+</main>
+<div id="app-footer"></div>
+<noscript><p style="padding:16px;background:#fff;color:#000">Esta propuesta necesita JavaScript para mostrar el menú y algunas secciones.</p></noscript>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/tracking.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/info.js"></script>
+</body>
+</html>

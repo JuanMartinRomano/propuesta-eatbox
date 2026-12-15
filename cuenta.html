@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cuenta | Eat Box, propuesta de rediseño</title>
+<meta name="description" content="Registro e inicio de sesión de ejemplo de la propuesta de Eat Box.">
+<meta name="theme-color" content="#241714">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body data-page="cuenta">
+<div id="app-header"></div>
+<main id="main">
+<section class="page-head"><div class="wrap">
+<p class="crumbs"><a href="index.html">Inicio</a> / <span>Cuenta</span></p>
+<h1>Tu <em>cuenta</em></h1>
+<p class="lead">Registrate o iniciá sesión. En esta propuesta es un ejemplo: no se crea ninguna cuenta real.</p>
+</div></section>
+<div class="wrap" style="padding-bottom:var(--s6)"><p class="disclaimer">Demostración. No se guardan contraseñas ni datos personales, y nada se envía a un servidor.</p>
+<div class="split" style="margin-top:var(--s4)">
+<section class="panel" id="ingreso" aria-labelledby="h-ing"><h2 id="h-ing" style="margin-top:0;font-size:1.8rem">Iniciar sesión</h2>
+<form class="form" id="log-f" novalidate>
+<div class="field"><label for="l-ema">Email</label><input id="l-ema" type="email" autocomplete="email" aria-describedby="l-ema-e"><p class="err" id="l-ema-e" hidden></p></div>
+<div class="field"><label for="l-pas">Contraseña</label><input id="l-pas" type="password" autocomplete="current-password" aria-describedby="l-pas-e"><p class="err" id="l-pas-e" hidden></p></div>
+<button type="submit" class="btn">Ingresar</button></form>
+<div class="ok-box" id="log-ok" role="status" tabindex="-1" hidden></div></section>
+<section class="panel" id="registro" aria-labelledby="h-reg"><h2 id="h-reg" style="margin-top:0;font-size:1.8rem">Crear cuenta</h2>
+<form class="form" id="reg-f" novalidate>
+<div class="field"><label for="r-nom">Nombre</label><input id="r-nom" type="text" autocomplete="name" aria-describedby="r-nom-e"><p class="err" id="r-nom-e" hidden></p></div>
+<div class="field"><label for="r-ema">Email</label><input id="r-ema" type="email" autocomplete="email" aria-describedby="r-ema-e"><p class="err" id="r-ema-e" hidden></p></div>
+<div class="field"><label for="r-pas">Contraseña (mínimo 8 caracteres)</label><input id="r-pas" type="password" autocomplete="new-password" aria-describedby="r-pas-e"><p class="err" id="r-pas-e" hidden></p></div>
+<label class="check"><input type="checkbox" id="r-ok"><span>Leí la <a href="privacidad.html">política de privacidad</a> y acepto el tratamiento de mis datos.</span></label><p class="err" id="r-ok-e" hidden></p>
+<button type="submit" class="btn">Crear cuenta</button></form>
+<div class="ok-box" id="reg-ok" role="status" tabindex="-1" hidden></div></section>
+</div></div>
+</main>
+<div id="app-footer"></div>
+<noscript><p style="padding:16px;background:#fff;color:#000">Esta propuesta necesita JavaScript para mostrar el menú y algunas secciones.</p></noscript>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/tracking.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/info.js"></script>
+</body>
+</html>

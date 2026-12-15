@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gift cards y regalos corporativos | Eat Box, propuesta de rediseño</title>
+<meta name="description" content="Gift cards y regalos corporativos de Eat Box con formulario de consulta.">
+<meta name="theme-color" content="#241714">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body data-page="regalos">
+<div id="app-header"></div>
+<main id="main">
+<section class="page-head"><div class="wrap">
+<p class="crumbs"><a href="index.html">Inicio</a> / <span>Gift cards y regalos corporativos</span></p>
+<h1>Gift cards y <em>regalos corporativos</em></h1>
+<p class="lead">Un regalo que se come, para el equipo, los clientes o un amigo.</p>
+</div></section>
+<div class="wrap" style="padding-bottom:var(--s6)">
+<h2 style="font-size:clamp(1.6rem,3vw,2.2rem)">Gift cards</h2>
+<div class="grid" id="gift-grid" style="margin-bottom:var(--s6)"></div>
+<section id="consulta" class="panel dk" aria-labelledby="h-con"><div class="split"><div><h2 id="h-con" style="margin-top:0">Consulta por regalos corporativos</h2><p>Contanos cuántos regalos necesitás y para cuándo. Armamos una propuesta a medida.</p><p class="hint">Formulario de demostración: no se envía a ningún servidor.</p></div>
+<form class="form" id="corp-f" novalidate>
+<div class="field"><label for="g-nom">Nombre y apellido</label><input id="g-nom" type="text" autocomplete="name" aria-describedby="g-nom-e"><p class="err" id="g-nom-e" hidden></p></div>
+<div class="field"><label for="g-emp">Empresa</label><input id="g-emp" type="text" autocomplete="organization" aria-describedby="g-emp-e"><p class="err" id="g-emp-e" hidden></p></div>
+<div class="field"><label for="g-ema">Email</label><input id="g-ema" type="email" autocomplete="email" aria-describedby="g-ema-e"><p class="err" id="g-ema-e" hidden></p></div>
+<div class="field"><label for="g-tel">Teléfono (opcional)</label><input id="g-tel" type="tel" autocomplete="tel"></div>
+<div class="field"><label for="g-cant">Cantidad de regalos</label><select id="g-cant"><option value="1-10">Hasta 10</option><option value="11-50">De 11 a 50</option><option value="51-200">De 51 a 200</option><option value="200+">Más de 200</option></select></div>
+<div class="field"><label for="g-msg">Mensaje</label><textarea id="g-msg" aria-describedby="g-msg-e"></textarea><p class="err" id="g-msg-e" hidden></p></div>
+<label class="check"><input type="checkbox" id="g-ok"><span>Acepto que Eat Box use estos datos para responder mi consulta. Más información en la <a href="privacidad.html">política de privacidad</a>.</span></label><p class="err" id="g-ok-e" hidden></p>
+<button type="submit" class="btn">Enviar consulta</button>
+</form></div>
+<div class="ok-box" id="corp-ok" role="status" tabindex="-1" hidden style="margin-top:var(--s3);color:var(--tinta)"></div>
+</section></div>
+</main>
+<div id="app-footer"></div>
+<noscript><p style="padding:16px;background:#fff;color:#000">Esta propuesta necesita JavaScript para mostrar el menú y algunas secciones.</p></noscript>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/tracking.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/info.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Catálogo | Eat Box, propuesta de rediseño</title>
+<meta name="description" content="Catálogo de ejemplo de Eat Box con buscador y filtros por categoría y restricción alimentaria.">
+<meta name="theme-color" content="#241714">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body data-page="catalogo">
+<div id="app-header"></div>
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Inicio</a> / <span id="crumb">Catálogo</span></p>
+      <h1 id="cat-title">Catálogo</h1>
+      <p class="lead" id="cat-text">Todo lo que ofrece Eat Box, con buscador y filtros.</p>
+      <p class="note-box" id="cat-aviso" hidden></p>
+    </div>
+  </section>
+
+  <div class="wrap cat-layout">
+    <aside>
+      <button type="button" class="btn btn-ghost filters-toggle" id="f-toggle" aria-expanded="false" aria-controls="filters">Buscar y filtrar</button>
+      <form class="filters" id="filters" role="search" aria-label="Buscar y filtrar productos" onsubmit="return false">
+        <div class="field"><label for="f-q">Buscar en el catálogo</label><input type="search" id="f-q" placeholder="Ej: langostinos, torta, vegetariana" autocomplete="off"></div>
+        <fieldset><legend>Categoría</legend><div id="f-cats"></div></fieldset>
+        <fieldset><legend>Restricción alimentaria</legend>
+          <label class="radio"><input type="checkbox" id="f-tacc"> Sin TACC</label>
+          <label class="radio"><input type="checkbox" id="f-veg"> Vegetariana</label>
+          <p class="hint">Si marcás las dos, ves los productos que cumplen ambas.</p>
+        </fieldset>
+        <fieldset><legend>Disponibilidad</legend>
+          <label class="radio"><input type="checkbox" id="f-fiestas"> Disponible el 23 y el 30 de diciembre</label>
+        </fieldset>
+        <button type="button" class="btn btn-ghost btn-sm" id="f-clear">Limpiar filtros</button>
+      </form>
+    </aside>
+    <section aria-labelledby="res-h">
+      <div class="result-bar">
+        <h2 id="res-h" style="font-size:1.1rem;font-family:var(--f-text);margin:0" aria-live="polite"><span id="res-n">0</span> productos</h2>
+        <div class="field" style="display:flex;align-items:center;gap:10px"><label for="f-sort">Ordenar</label>
+          <select id="f-sort"><option value="rel">Destacados primero</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="az">Nombre: A a Z</option></select></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden><h2 style="font-size:1.5rem">No encontramos productos con esos filtros</h2><p>Probá con otra palabra o limpiá los filtros.</p><button type="button" class="btn" id="f-clear2">Limpiar filtros</button></div>
+    </section>
+  </div>
+</main>
+<div id="app-footer"></div>
+<noscript><p style="padding:16px;background:#fff;color:#000">Esta propuesta necesita JavaScript para mostrar el catálogo.</p></noscript>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/tracking.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/catalog.js"></script>
+</body>
+</html>
